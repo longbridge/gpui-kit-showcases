@@ -1,0 +1,20 @@
+{
+    "id": "pg-gui",
+    "name": "PgGui",
+    "author": "Gints Polis",
+    "description": "pg-gui is a fast, native PostgreSQL workbench. Write SQL with real completions, hover, diagnostics and formatting from an embedded Postgres Language Server. Run single statements, whole scripts or batches from your project folder.",
+    "category": "dev",
+    "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+    ],
+    "website": null,
+    "source": "https://github.com/gintsgints/pg-gui",
+    "publishedAt": "2026-11-08T12:35:00+08:00",
+    "starsUpdatedAt": "2026-11-08T12:35:00+08:00",
+    "previews": [
+        "preview0.png",
+        "preview1.png"
+    ]
+}
