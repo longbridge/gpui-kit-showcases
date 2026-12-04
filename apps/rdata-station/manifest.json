@@ -1,0 +1,21 @@
+{
+  "id": "rdata-station",
+  "name": "RdataStation v2",
+  "author": "ling-love-xin",
+  "description": "Local-first database workbench in Rust and GPUI-kit: query MySQL, PostgreSQL, SQLite and DuckDB, then keep going after the query with column lineage, DuckDB profiling, mock data and a versioned asset archive.",
+  "category": "dev",
+  "platforms": [
+    "Windows"
+  ],
+  "website": null,
+  "source": "https://github.com/ling-love-xin/RdataStation-v2",
+  "building": true,
+  "publishedAt": "2026-12-04T00:00:00+08:00",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png",
+    "preview3.png",
+    "preview4.png"
+  ]
+}
