@@ -1,0 +1,13 @@
+{
+  "id": "bunshn",
+  "name": "Bunshn",
+  "author": "Bunshn",
+  "description": "A native desktop app for running coding agents. Run Claude Code, Codex, OpenCode and Grok Build threads side by side, approve their actions, review every change with diffs and checkpoints, and see all agent activity and cost on one timeline.",
+  "category": "dev",
+  "platforms": ["Windows"],
+  "website": "https://bunshn.dev/",
+  "source": "https://github.com/Bunshn/bunshn",
+  "publishedAt": "2026-12-08T16:45:00Z",
+  "previews": ["preview0.png", "preview1.png"],
+  "building": true
+}
