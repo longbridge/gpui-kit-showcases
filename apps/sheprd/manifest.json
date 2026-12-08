@@ -1,0 +1,12 @@
+{
+  "id": "sheprd",
+  "name": "Sheprd",
+  "author": "sheprd-labs",
+  "description": "A native client for Herdr on macOS, Linux and Windows. View terminal sessions, workspaces, Git worktrees and agent activity through your local Herdr daemon, and review agent changes with inline notes.",
+  "category": "terminal",
+  "platforms": ["macOS", "Linux", "Windows"],
+  "website": "https://sheprd.org",
+  "source": "https://github.com/sheprd-labs/sheprd",
+  "publishedAt": "2026-12-08T16:45:00Z",
+  "previews": ["preview0.png", "preview1.png"]
+}

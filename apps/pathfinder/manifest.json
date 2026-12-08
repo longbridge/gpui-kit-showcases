@@ -1,0 +1,12 @@
+{
+  "id": "pathfinder",
+  "name": "Pathfinder",
+  "author": "bariskisir",
+  "description": "An open-source, cross-platform Git desktop client built with Rust and GPUI. Stage hunks, compare files side by side, browse the log graph, manage branches, stashes and remotes, and run Git-Flow from one window.",
+  "category": "dev",
+  "platforms": ["macOS", "Windows", "Linux"],
+  "website": null,
+  "source": "https://github.com/bariskisir/Pathfinder",
+  "publishedAt": "2026-12-08T16:45:00Z",
+  "previews": ["preview0.png", "preview1.png"]
+}

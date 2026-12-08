@@ -1,0 +1,12 @@
+{
+  "id": "kastrel",
+  "name": "Kastrel",
+  "author": "kastrel-app",
+  "description": "A simple, fast mod manager for Thunderstore games like Lethal Company, R.E.P.O., PEAK and Risk of Rain 2. Finds your games, browses Thunderstore, resolves dependencies, keeps profiles and share codes, with Archipelago multiworlds built in.",
+  "category": "work",
+  "platforms": ["Windows", "Linux", "macOS"],
+  "website": null,
+  "source": "https://github.com/kastrel-app/kastrel",
+  "publishedAt": "2026-12-08T16:45:00Z",
+  "previews": ["preview0.png", "preview1.png"]
+}

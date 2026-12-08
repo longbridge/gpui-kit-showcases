@@ -1,0 +1,12 @@
+{
+  "id": "rainy",
+  "name": "Rainy",
+  "author": "RainyMarks",
+  "description": "A native Windows AI workbench for office work, research and code: an agent that edits files, runs commands and checks its own work, with an editor, Office and PDF previews, WSL and SSH remote development, and MCP.",
+  "category": "dev",
+  "platforms": ["Windows"],
+  "website": null,
+  "source": "https://github.com/RainyMarks/Rainy",
+  "publishedAt": "2026-12-08T16:45:00Z",
+  "previews": ["preview0.png", "preview1.png"]
+}

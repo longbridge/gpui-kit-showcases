@@ -1,0 +1,12 @@
+{
+  "id": "fundacad",
+  "name": "FundaCAD",
+  "author": "Paraxdev",
+  "description": "Free, open source parametric CAD for 3D printing. Sketch a shape with exact dimensions and constraints, turn it into a solid, inspect and render it, then export a file for your slicer.",
+  "category": "work",
+  "platforms": ["Windows", "macOS", "Linux"],
+  "website": "https://fundacad.dev/",
+  "source": "https://github.com/Paraxdev/FundaCAD",
+  "publishedAt": "2026-12-08T16:45:00Z",
+  "previews": ["preview0.png", "preview1.png"]
+}
