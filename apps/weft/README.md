@@ -22,8 +22,6 @@ A value map gives the values of a bus names, such as the states of a state machi
 
 Pick the wires of a UART, SPI or I2C bus, add a decoder, and the bytes, words or frames show up as rows of their own. Framing and parity errors and transfers cut short are flagged. There's a valid/ready decoder that marks every transfer and stall, and for anything homegrown you can write a decoder in any language: it reads signal changes on stdin and prints what it decoded. Programs that come with a view or project file only run once you've said you trust that folder.
 
-![An SPI flash answering its JEDEC ID command, decoded byte by byte](preview2.png)
-
 ## Your view sticks around
 
 Weft remembers the signals, formats, groups and markers of each file, and keeps them when you rerun the simulation. Save a view to a file to keep it or send it to someone. GTKWave save files open directly, with their groups, formats, markers and translate filters.
