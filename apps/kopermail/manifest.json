@@ -4,9 +4,19 @@
   "author": "bschelst",
   "description": "A fast, native mail client for Microsoft 365, Outlook.com, Gmail, IMAP and POP3, written in Rust. Ribbon-style mail, compose, calendar and people views, rules, offline folders and S/MIME.",
   "category": "work",
-  "platforms": ["Linux", "Windows", "macOS"],
+  "platforms": [
+    "Linux",
+    "Windows",
+    "macOS"
+  ],
   "website": "https://kopermail.com",
   "source": "https://github.com/bschelst/kopermail",
   "publishedAt": "2026-12-08T16:45:00Z",
-  "previews": ["preview0.png", "preview1.png", "preview2.png"]
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ],
+  "stars": 4,
+  "starsUpdatedAt": "2026-12-08T22:40:55.418Z"
 }

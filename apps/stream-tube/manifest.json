@@ -4,9 +4,17 @@
   "author": "Avaneesh-Inamdar",
   "description": "A native YouTube client written in Rust. No browser, no ads, no tracking, with SponsorBlock, DeArrow and Return YouTube Dislike built in, plus subscriptions, playlists, history and downloads.",
   "category": "work",
-  "platforms": ["Windows", "Linux"],
+  "platforms": [
+    "Windows",
+    "Linux"
+  ],
   "website": null,
   "source": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
   "publishedAt": "2026-12-08T16:45:00Z",
-  "previews": ["preview0.png", "preview1.png"]
+  "previews": [
+    "preview0.png",
+    "preview1.png"
+  ],
+  "stars": 2644,
+  "starsUpdatedAt": "2026-12-08T22:40:55.418Z"
 }

@@ -4,9 +4,18 @@
   "author": "super-libre",
   "description": "Speech to text and text to speech for Linux and macOS. Press a shortcut to dictate into any app, or select text to hear it read aloud. Choose local models on CPU or GPU, or cloud services with your own API key.",
   "category": "work",
-  "platforms": ["Linux", "macOS"],
+  "platforms": [
+    "Linux",
+    "macOS"
+  ],
   "website": null,
   "source": "https://github.com/super-libre/super-voice",
   "publishedAt": "2026-12-08T16:45:00Z",
-  "previews": ["preview0.png", "preview1.png", "preview2.png"]
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ],
+  "stars": 77,
+  "starsUpdatedAt": "2026-12-08T22:40:55.418Z"
 }
