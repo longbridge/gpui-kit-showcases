@@ -1,0 +1,12 @@
+{
+  "id": "weft",
+  "name": "Weft",
+  "author": "lukad",
+  "description": "A fast waveform viewer for RTL and FPGA engineers. Opens VCD, FST and GHW dumps from Verilator, Icarus Verilog, GHDL and other simulators, stays smooth with thousands of signals, decodes UART, SPI and I2C, names bus values and remembers your view of every file.",
+  "category": "dev",
+  "platforms": ["macOS", "Windows", "Linux"],
+  "website": "https://weft.fnord.tech",
+  "source": "https://github.com/lukad/weft",
+  "publishedAt": "2026-12-08T00:00:00Z",
+  "previews": ["preview0.png", "preview1.png"]
+}
