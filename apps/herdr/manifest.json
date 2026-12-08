@@ -2,8 +2,8 @@
   "id": "herdr",
   "name": "Herdr",
   "author": "herdrdev",
-  "description": "A desktop app for terminals and coding agents. Keep work in spaces with tabs and split panes, see which agents are working, blocked or done, reach remote machines over SSH, and leave terminals running after the window closes.",
-  "category": "terminal",
+  "description": "An app for running coding agents that you shape by asking. See which agent needs you, keep agents running in herdr-core after the window closes, reach every machine over SSH, and let your agent rewrite its layouts and mods.",
+  "category": "dev",
   "platforms": [
     "macOS",
     "Windows",

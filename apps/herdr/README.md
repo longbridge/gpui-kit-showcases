@@ -1,31 +1,31 @@
 # Herdr
 
-Herdr is a desktop app for terminals and coding agents, built with Rust, GPUI and GPUI Kit. It keeps work organized in spaces, shows which agents need attention, and leaves terminals running when the window closes.
+Herdr is an app for running coding agents that you shape by asking. It runs real terminals, so Claude Code, Codex or any other agent works the way it already does, and the window around them is plain files your own agent can change. Built with Rust, GPUI and GPUI Kit.
 
-![Herdr with a space of terminals and the agents sidebar](preview0.png)
+![Herdr's default layout: spaces and agents in the sidebar, two agents side by side](preview0.png)
 
-## Find your work
+## See who needs you
 
-A space holds work on one machine, usually in one repository. Each space has tabs, and each tab can be split into panes that place terminals or mod panels side by side. An unnamed space follows the folder of its first terminal, and new tabs start in the focused terminal's folder.
+Each agent tells Herdr whether it is working, done or waiting on you, using OSC 7501, an open status protocol that a script can speak with one line. The sidebar and the tabs show which agent needs you, so there is no need to keep checking the rest. A space usually holds one repository and a tab holds one task.
 
-## See which agents need you
+## Close it, they keep working
 
-The agents sidebar gathers agents from every space into one list, including workers started by another agent. Agents that report their status show as working, blocked, done or idle, so a blocked agent waiting for input stands out. Clicking an agent jumps to it; a worker without a pane opens in a peek view over the current tab and can be kept as a tab.
+Agents run in herdr-core, a small server on your machine, not in the window. Quitting, updating or crashing the app leaves every terminal where it was, and after a reboot kept panes come back in their last folders.
 
-## Terminals that keep running
+## Every machine in one sidebar
 
-The window arranges terminals while a separate core runs them. Closing the window leaves them running, and after a reboot or crash kept panes come back in their last folders. Programs that describe how to resume themselves start again where they left off.
+Any machine reachable over SSH, such as a server, a VM or a cloud sandbox, can be added. Its spaces and agents appear in the same sidebar under its name and keep running while the laptop sleeps. A phone app shows the same agents and opens the real terminal to answer them.
 
-## Work on other machines
+## Agents run agents
 
-Spaces can live on SSH machines, where their terminals run remotely. Each machine keeps its own spaces, tabs and splits, and remote work continues while the laptop sleeps or the local window is closed.
+An agent can start a helper with `hc run`, steer it with `hc send`, and get its report back in its own input, so a review or test run happens without copying text between windows.
 
-![Herdr settings and command palette](preview1.png)
+![The built-in Terminals layout with only tabs and terminals](preview1.png)
 
-## Make it yours
+## Change anything by asking
 
-A command palette finds every action and its shortcut, and settings cover fonts, colors, sounds, line height, cell width and scroll speed. Layouts arrange the window, and mods are small JavaScript programs that draw its panels, menus and dialogs. Built-in layouts include Herdr, Terminals and Herdr 98, and personal layouts, mods and key bindings reload as soon as they are saved.
+Layouts, sidebar, tabs, keys and themes live as plain files in `~/.config/herdr-app`, with an `AGENTS.md` that explains them to your agent. Describing a change, such as a timer on each tab, is enough for the agent to write it. Built-in layouts include Herdr, Terminals and Herdr 98, and the community gallery shares hundreds of layouts and mods.
 
-Herdr runs on macOS (Apple Silicon), Linux (x86-64 and ARM64) and Windows (x64), and is released under the Apache 2.0 license.
+Herdr runs on macOS, Windows and Linux. The app, herdr-core and Herdr TUI are open source under Apache 2.0.
 
 [Official website](https://herdr.dev) · [Source code](https://github.com/herdrdev/herdr-app)
