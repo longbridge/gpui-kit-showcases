@@ -1,0 +1,20 @@
+{
+  "id": "rylux-organizer",
+  "name": "Rylux Organizer",
+  "author": "Mattia Peretti",
+  "description": "Free photo organizer for photographers. Sorts RAW and JPEG files into folders by EXIF capture date, keeps XMP sidecars and RAW+JPEG pairs together, and shows every planned move before it touches a file. Imports from SD cards too.",
+  "category": "work",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "website": "https://www.rylux.app/organizer",
+  "source": null,
+  "publishedAt": "2026-12-11T00:00:00Z",
+  "stars": null,
+  "starsUpdatedAt": null,
+  "previews": [
+    "preview0.png",
+    "preview1.png"
+  ]
+}
