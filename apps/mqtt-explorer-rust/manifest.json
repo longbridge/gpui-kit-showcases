@@ -1,0 +1,19 @@
+{
+  "id": "mqtt-explorer-rust",
+  "name": "MQTT Explorer Rust",
+  "author": "HanHan666666",
+  "description": "A native MQTT desktop client built with Rust and GPUI Kit. Browse topic trees, decode and compare payloads, chart live values, and revisit message history stored in SQLite. An opt-in CLI and MCP server let AI tools query topics and messages.",
+  "category": "dev",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "website": null,
+  "source": "https://github.com/HanHan666666/MQTT-Explorer-Rust",
+  "publishedAt": "2026-12-12T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png"
+  ]
+}
