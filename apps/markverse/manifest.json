@@ -1,0 +1,22 @@
+{
+  "id": "markverse",
+  "name": "MarkVerse",
+  "author": "markverse-app",
+  "description": "A local-first Markdown editor built natively with Rust and GPUI Kit. Features WYSIWYG editing with block-level source fidelity, LaTeX math, Mermaid diagrams, 16 paired themes, and a reviewable diff AI writing companion across macOS, Windows, and Linux.",
+  "category": "work",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "website": "https://markverse.cc",
+  "source": "https://github.com/markverse-app/markverse",
+  "publishedAt": "2026-12-13T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png",
+    "preview3.png",
+    "preview4.png"
+  ]
+}
