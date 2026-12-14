@@ -10,8 +10,6 @@ Capture a region, a full display, a freehand or polygon shape, or several window
 
 Sixteen annotation tools cover shapes, arrows, pen, highlighter, text, numbered labels, spotlight, magnifier, mosaic and blur. Results can be copied, pinned, or exported as PNG, JPEG, WebP or PDF, and recent captures can be replayed and edited again.
 
-![Snap Desk region capture with the annotation toolbar](preview1.png)
-
 ## Scrolling capture
 
 The first scroll inside the selection sets a vertical or horizontal direction. Frames are stitched while you scroll, with a live preview, and the result can be cropped before it is copied, saved, pinned or recognized.
@@ -20,7 +18,7 @@ The first scroll inside the selection sets a vertical or horizontal direction. F
 
 Record a region, a window or a whole display to MP4 or GIF, with system audio, microphone and pointer. Key hints, click rings, pointer trails and live annotations help viewers follow along. The editor adds automatic zoom on clicks, a background with padding and rounded corners, motion blur and trimming, and keeps the original recording for another export.
 
-![Snap Desk recording editor with zoom and export settings](preview2.png)
+![Snap Desk recording editor with zoom and export settings](preview1.png)
 
 ## Pins and picture in picture
 
