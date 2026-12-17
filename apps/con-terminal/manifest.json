@@ -1,0 +1,20 @@
+{
+  "id": "con-terminal",
+  "name": "con",
+  "author": "nowledge-co",
+  "description": "A fast native terminal with an optional built-in AI agent, built with Rust and GPUI Kit. Keep your shell, SSH and tmux workflows, split panes and broadcast input, and ask the agent about what is on screen.",
+  "category": "terminal",
+  "platforms": [
+    "macOS",
+    "Linux",
+    "Windows"
+  ],
+  "website": "https://con.nowledge.co",
+  "source": "https://github.com/nowledge-co/con-terminal",
+  "publishedAt": "2026-12-17T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ]
+}
