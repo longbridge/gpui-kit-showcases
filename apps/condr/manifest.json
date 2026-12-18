@@ -1,0 +1,19 @@
+{
+  "id": "condr",
+  "name": "Condr",
+  "author": "condrdev",
+  "description": "The workspace for coding agents. Run Claude Code, Codex, OpenCode and more side by side, see at a glance which agent needs you, and keep them running in a background server after the window closes. Reach other machines over SSH or peer-to-peer, and check in from your phone.",
+  "category": "dev",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "website": "https://condr.dev",
+  "source": "https://github.com/condrdev/condr",
+  "publishedAt": "2026-12-18T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png"
+  ]
+}
