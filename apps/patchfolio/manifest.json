@@ -1,0 +1,21 @@
+{
+  "id": "patchfolio",
+  "name": "Patchfolio",
+  "author": "Webb-L",
+  "description": "A desktop Git client for reviewing commit history and diffs, staging individual hunks or lines, and managing multiple repositories and worktrees in one workspace.",
+  "category": "dev",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "website": null,
+  "source": "https://github.com/Webb-L/patchfolio",
+  "publishedAt": "2026-12-04T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png"
+  ],
+  "stars": 5,
+  "starsUpdatedAt": "2026-12-18T02:24:29.329Z"
+}

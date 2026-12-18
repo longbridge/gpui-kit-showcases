@@ -1,0 +1,20 @@
+{
+  "id": "mezzotint",
+  "name": "Mezzotint",
+  "author": "TerrorSquad",
+  "description": "A fast, private gallery app for Linux and macOS, built with Rust and GPUI Kit. Browse, view, organise and download image galleries into a library that can be encrypted at rest; find pictures by colour, words or likeness, offline.",
+  "category": "work",
+  "platforms": [
+    "macOS",
+    "Linux"
+  ],
+  "website": "https://mezzotint.goranninkovic.com/",
+  "source": "https://github.com/TerrorSquad/mezzotint",
+  "publishedAt": "2026-12-09T09:56:48Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png"
+  ],
+  "stars": 30,
+  "starsUpdatedAt": "2026-12-18T02:24:29.329Z"
+}
