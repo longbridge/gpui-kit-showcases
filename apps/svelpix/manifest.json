@@ -1,0 +1,21 @@
+{
+  "id": "svelpix",
+  "name": "Svelpix",
+  "author": "sn4k3",
+  "description": "An offline JPEG optimizer for Windows, Linux and macOS. It tries lossless rewrites first, then re-encodes with a perceptual quality check, keeps the smallest result that passes your profile, preserves Ultra HDR gain maps and never touches originals by default.",
+  "category": "work",
+  "platforms": [
+    "Windows",
+    "Linux",
+    "macOS"
+  ],
+  "website": null,
+  "source": "https://github.com/sn4k3/Svelpix",
+  "publishedAt": "2026-12-18T17:10:00+08:00",
+  "previews": [
+    "preview0.png",
+    "preview1.png"
+  ],
+  "stars": null,
+  "starsUpdatedAt": null
+}
