@@ -1,0 +1,18 @@
+{
+  "id": "persim",
+  "name": "Persim",
+  "author": "w3cub",
+  "description": "A native macOS browser built with Rust and GPUI: Chrome-style tabs and bookmarks, WebExtensions, ad blocking, HLS/DASH video downloads, and AI shortcuts without bundling Chromium.",
+  "category": "work",
+  "platforms": [
+    "macOS"
+  ],
+  "website": "https://persim.w3cub.com/",
+  "source": null,
+  "publishedAt": "2026-12-18T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ]
+}
