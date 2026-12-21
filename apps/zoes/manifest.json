@@ -1,0 +1,20 @@
+{
+  "id": "zoes",
+  "name": "Zoes",
+  "author": "usezoes",
+  "description": "A native, open-source agentic development environment for Claude Code, Codex, Cursor, OpenCode and more. Run coding agents in parallel, each in its own Git worktree, review every diff next to the chat, and schedule recurring work with automations. Built in Rust.",
+  "category": "dev",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "website": "https://zoes.dev",
+  "source": "https://github.com/usezoes/zoes",
+  "publishedAt": "2026-09-30T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ]
+}
