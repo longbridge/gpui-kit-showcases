@@ -1,0 +1,20 @@
+{
+  "id": "yams-analyzer",
+  "name": "YAMS Analyzer",
+  "author": "Leonezz",
+  "description": "Follow one frame through a recording or live stream. Trace a pixel to its reference picture, check timing and codec fields against the original bits, listen to the same instant and export a clip your team can replay.",
+  "category": "dev",
+  "platforms": [
+    "macOS",
+    "Linux"
+  ],
+  "website": "https://yams.zhuwenq.cc/en/analyzer/",
+  "source": "https://github.com/Leonezz/media-server",
+  "building": true,
+  "publishedAt": "2026-12-21T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ]
+}
