@@ -1,0 +1,21 @@
+{
+  "id": "bolttorrent",
+  "name": "BoltTorrent",
+  "author": "Piwqust",
+  "description": "A fast BitTorrent client with a Rust engine and a GPU-drawn window. Matches qBittorrent feature by feature, including a compatible Web UI and WebAPI, offers two looks, detailed statistics, search and RSS, and can seed your own torrents only through your VPN with a kill switch.",
+  "category": "work",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "website": null,
+  "source": "https://github.com/Piwqust/BoltTorrent",
+  "publishedAt": "2026-12-21T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png",
+    "preview3.png",
+    "preview4.png"
+  ]
+}
