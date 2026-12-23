@@ -4,9 +4,18 @@
   "author": "bitdan",
   "description": "Free, open-source screenshot and screen recording toolkit: region and scrolling capture, annotation, pinned images, picture-in-picture, MP4/GIF recording with an editor, OCR, translation and clipboard history.",
   "category": "system",
-  "platforms": ["Windows", "macOS", "Linux"],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
   "website": "https://bitdan.github.io/snap-desk/",
   "source": "https://github.com/bitdan/snap-desk",
   "publishedAt": "2026-12-14T00:00:00Z",
-  "previews": ["preview0.png", "preview1.png"]
+  "previews": [
+    "preview0.png",
+    "preview1.png"
+  ],
+  "stars": 37,
+  "starsUpdatedAt": "2026-12-23T03:39:48.078Z"
 }
