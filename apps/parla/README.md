@@ -20,13 +20,9 @@ Each workspace stays signed in, with its own badge, a switcher and one view of a
 
 Jump to a conversation with the quick switcher, run actions from the command palette, and change any shortcut in the keymap.
 
-![The quick switcher open over a conversation](preview2.png)
-
 ## Find what was said
 
 Search messages across the workspace and open a result in its conversation.
-
-![Search results in Parla](preview3.png)
 
 ## Join live calls
 
