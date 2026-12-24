@@ -1,0 +1,23 @@
+{
+  "id": "parla",
+  "name": "Parla",
+  "author": "Oscar Blanco",
+  "description": "An open-source, low-resource desktop client for Slack, written in Rust. Many workspaces, threads, search, live calls, themes and a keyboard-first interface. Unofficial: not affiliated with Slack.",
+  "category": "work",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "website": "https://oscarbc96.github.io/parla/",
+  "source": "https://github.com/oscarbc96/parla",
+  "building": true,
+  "publishedAt": "2026-12-24T06:16:28Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png",
+    "preview3.png",
+    "preview4.png"
+  ]
+}
