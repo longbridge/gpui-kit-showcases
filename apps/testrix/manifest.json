@@ -2,7 +2,7 @@
   "id": "testrix",
   "name": "Testrix",
   "author": "antipro",
-  "description": "A native desktop API client and YAML-backed request workbench with built-in Git history, bidirectional sync, OpenAPI/Postman/Apifox import, QuickJS post-scripts, and API docs sharing.",
+  "description": "A native desktop API client and YAML-backed workbench built with Rust and GPUI Kit, featuring a MITM HTTP/HTTPS proxy, DAG workflows, Git history & sync, OpenAPI/Postman/Apifox import, QuickJS post-scripts, and API docs sharing.",
   "category": "dev",
   "platforms": [
     "macOS",
@@ -14,7 +14,8 @@
   "building": false,
   "publishedAt": "2026-11-23T00:00:00Z",
   "previews": [
-    "preview0.png"
+    "preview0.png",
+    "preview1.png"
   ],
   "stars": 1,
   "starsUpdatedAt": "2026-11-30T06:20:00.905Z"
