@@ -1,0 +1,21 @@
+{
+  "id": "taggy",
+  "name": "Taggy",
+  "author": "zipfried",
+  "description": "Local-first desktop file and media tagger built with Rust and GPUI Kit. Organize audio samples, images, videos, and general files with hierarchical tags in a self-contained .taggy/ folder without restructuring your folders.",
+  "category": "work",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "website": null,
+  "source": "https://github.com/zipfried/taggy",
+  "building": true,
+  "publishedAt": "2026-12-25T00:00:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ]
+}
