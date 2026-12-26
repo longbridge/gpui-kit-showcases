@@ -1,0 +1,13 @@
+{
+  "id": "quarry",
+  "name": "Quarry",
+  "author": "Dipendra Bhardwaj",
+  "description": "Open-source native database client for PostgreSQL, MySQL, SQL Server, SQLite, Redis and MongoDB. Edit data in a grid or as JSON, write SQL with autocomplete, and work with an AI assistant that asks before it changes anything.",
+  "category": "dev",
+  "platforms": ["macOS", "Windows", "Linux"],
+  "website": null,
+  "source": "https://github.com/Dipendra-creator/quarry",
+  "building": true,
+  "publishedAt": "2026-12-26T00:00:00Z",
+  "previews": ["preview0.png", "preview1.png", "preview2.png"]
+}
