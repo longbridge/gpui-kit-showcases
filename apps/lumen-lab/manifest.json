@@ -1,0 +1,12 @@
+{
+  "id": "lumen-lab",
+  "name": "Lumen Lab",
+  "author": "rainbowfetch",
+  "description": "Live visuals that move with your music, projected onto real things. Mix flowing ink, ferrofluid and electric threads to the beat, then fit them to a wall, a tree or an old hutch. For VJs, projection artists and printmakers.",
+  "category": "work",
+  "platforms": ["Windows"],
+  "website": "https://lumenlab.rainbowfetch.com/",
+  "source": "https://github.com/grahamton/Lumen-Lab",
+  "publishedAt": "2026-12-26T00:00:00Z",
+  "previews": ["preview0.png", "preview1.png", "preview2.png"]
+}
