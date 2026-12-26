@@ -1,0 +1,12 @@
+{
+  "id": "yaltri",
+  "name": "Yaltri",
+  "author": "emrebal98",
+  "description": "A small toolbox in the system tray for Windows and Linux: search apps, files and games with a built-in calculator, pick colors from anywhere on screen, see wireless device battery levels and choose which player the media keys control.",
+  "category": "system",
+  "platforms": ["Windows", "Linux"],
+  "website": null,
+  "source": "https://github.com/emrebal98/yaltri",
+  "publishedAt": "2026-12-26T16:17:45Z",
+  "previews": ["preview0.png", "preview1.png", "preview2.png", "preview3.png"]
+}
