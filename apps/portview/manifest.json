@@ -1,0 +1,12 @@
+{
+  "id": "portview",
+  "name": "PortView",
+  "author": "vcyang",
+  "description": "PortView is a native desktop app for monitoring live TCP and UDP connections per process. Filter by protocol, port, PID or connection state, inspect selected processes with child process and call-chain views, and watch traffic and connection stats auto-refresh in real time.",
+  "category": "system",
+  "platforms": ["macOS", "Windows", "Linux"],
+  "website": null,
+  "source": "https://github.com/vcqr/portview",
+  "publishedAt": "2026-12-29T00:00:00Z",
+  "previews": ["preview0.png"]
+}
