@@ -14,8 +14,6 @@ Choose a source folder and a destination for the new image. Run compression tria
 
 The space map shows which folders account for the most data. Its rectangles represent file sizes before compression, so you can see how much of a project consists of source files, illustrations, or translations.
 
-![Space map of a handbook with folders ranked by file size](preview2.png)
-
 # Recover an earlier version of a file
 
 Compare a saved image with your working folder or with another image. Studio checks regular files by relative path and SHA-256, then groups the results by what changed and which files appear on only one side. When comparing two images, you can also preview line changes in small UTF-8 text files.
@@ -23,5 +21,3 @@ Compare a saved image with your working folder or with another image. Studio che
 ![Comparison of two images showing a changed document and files unique to each version](preview3.png)
 
 Select the files you need in the image and extract them to a new folder. You can review the earlier copies alongside your current work before deciding what to replace.
-
-![Two documents selected for extraction while a third remains unchecked](preview4.png)
