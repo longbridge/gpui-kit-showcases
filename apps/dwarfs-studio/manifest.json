@@ -1,0 +1,18 @@
+{
+  "id": "dwarfs-studio",
+  "name": "DwarFS Studio",
+  "author": "Retengart",
+  "description": "Create and browse compressed DwarFS filesystem images on Linux. Preview photos, compare an image with a local folder, and restore individual files without unpacking the entire image.",
+  "category": "system",
+  "platforms": [
+    "Linux"
+  ],
+  "website": "https://retengart.github.io/dwarfs-studio-site/",
+  "source": "https://github.com/Retengart/dwarfs-studio",
+  "publishedAt": "2026-12-30T22:27:31Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview3.png"
+  ]
+}
