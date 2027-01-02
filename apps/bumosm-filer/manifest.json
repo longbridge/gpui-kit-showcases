@@ -2,7 +2,7 @@
   "id": "bumosm-filer",
   "name": "BuMoSm Filer",
   "author": "nabehiro",
-  "description": "A file manager for Windows built with Rust and GPUI. Tabs and split panes, a divided view, search inside files and archives, bookmarks, a PowerShell panel, compress and extract, batch rename, and custom themes.",
+  "description": "A file manager for Windows built with Rust and GPUI. Fast copy, move and delete, theme and language editing, folder locking, overlay icon switching, external apps, tabs and split panes, and search inside files and archives.",
   "category": "system",
   "platforms": [
     "Windows"
@@ -13,9 +13,7 @@
   "previews": [
     "preview0.png",
     "preview1.png",
-    "preview2.png",
-    "preview3.png",
-    "preview4.png"
+    "preview2.png"
   ],
   "stars": 0,
   "starsUpdatedAt": "2026-11-23T08:32:23.804Z"
