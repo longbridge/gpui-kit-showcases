@@ -4,64 +4,69 @@ A file manager for Windows, built with Rust and GPUI. GPU-accelerated drawing ke
 
 BuMoSm stands for Buttery Motion Smooth: scrolling in the tree, the file list, search results and the gallery is meant to feel as fluid as butter.
 
+## New in version 1.1.0
+
+- Fast copy, move and delete
+- Edit themes with a color palette, and edit the wording of the screens or make a new language
+- Lock folders to stop file operations on them, while their contents can still be viewed and searched
+- Choose which overlay icons are shown, folder by folder
+- Open selected files in external applications of your choice
+
+## Benchmark
+
+| Operation | Filer | Windows Explorer |
+|---|---:|---:|
+| Copy, within drive C | 4.12 | 16.14 |
+| Move, drive C to drive D | 2.62 | 18.44 |
+| Permanent delete | 0.51 | 3.45 |
+
+Times in seconds on internal SSDs, about 5 GB in 5,060 files, measured with development versions of v1.1.0. Copy and move were measured on one PC, permanent delete on another. Results depend on the PC and the drive. More results are in the [README on GitHub](https://github.com/BuMoSm-Series/BuMoSmFiler).
+
 ## Browse your way
 
 - A folder tree and a file list, with the tree on the left or the right
 - Multiple tabs. Drag a tab to the edge of a pane to split the view, and swap the left and right panes with Ctrl+E
 - Divided view (Ctrl+D) splits the tree and the file list into two stacked sets, so you can copy between folders while watching both sides
-- Top level (Ctrl+R) shows only the folder you choose at the top of the tree, which keeps a deep tree easy to read
-- Seven view modes (Details, List, Tiles, and four icon sizes), remembered for each folder together with the column widths
-- Home, Gallery (pictures lined up by month), Network, and the Recycle Bin in the tree, with Restore and Empty Recycle Bin
-- Hidden files, hidden folders and protected system files can be shown, dimmed, by separate settings
+- Top level (Ctrl+R) shows only the folder you choose at the top of the tree
+- Seven view modes, remembered for each folder together with the column widths
+- Home, Gallery, Network, and the Recycle Bin in the tree
 
 ## Search
 
-- Search for folder names, file names, or the text inside files
-- Wildcards, several names separated by commas, regular expressions, match case, whole word, extension filter, subfolders, and Git-tracked files only
-- Files inside archives are searched too, including archives inside archives
-- Results open in their own tab, and items found inside archives can be dragged out
-- Character encodings of file contents are detected automatically
+- Search for folder names, file names, or the text inside files, with wildcards, regular expressions and filters
+- Files inside archives are searched too
+- Results open in their own tab and can be exported to CSV
 
 ## Work with files
 
-- Copy, cut, paste, rename and delete (Recycle Bin or permanent), with Undo and Redo for most operations
-- A warning is always shown before deleting locations that Windows or apps depend on
-- Drag and drop between the list, the tree and the panes to move, copy or create a shortcut
-- The same right-click menu as Windows Explorer, and items you do not use can be hidden
-- Rename several files at once: the same name or extension for all, or one by one
-- Folder memos: a short note on a folder, shown next to its name in the tree
-- Compress and extract Zip, 7z, tar.gz, tar.bz2, gz and bz2. Zip and 7z can have an AES-256 password, and several jobs can run at once with a progress card for each
-- Split a file into parts and join files back together
+- Copy, cut, paste, rename and delete, with Undo and Redo for most operations
+- The same right-click menu as Windows Explorer
+- Create new folders and files from the toolbar
+- Rename several files at once
+- Folder memos shown next to the folder name in the tree
+- Compress and extract Zip, 7z, tar.gz, tar.bz2, gz and bz2, with AES-256 passwords for Zip and 7z
+- Split a file into parts and join files
 
 ## Bookmarks and shell panel
 
-- Bookmarks (Ctrl+B) can be put into groups up to three levels deep, with your own icons, and used from the keyboard
+- Bookmarks (Ctrl+B) with groups and your own icons
 - A shell panel at the bottom of the window (Ctrl+`) for running PowerShell. You choose which installed version to use
-
-## Light and quick
-
-- Smooth scrolling with adjustable speed and acceleration
-- An option to lower the animation frame rate while running on battery power
-- Resident mode for quick launch: the window hides instead of closing, with a tray icon, a hotkey, and an option to start at sign-in
-- The total size of the open folder is counted in the background and shown in the status bar
 
 ## Make it yours
 
-- Built-in color themes, plus custom themes written as JSON files
-- Display language switching between English and Japanese, and more languages can be added by copying a language file
-- Choose where the app starts: a folder of your choice, or the last folder
-- Window position, size and maximized state are restored on the next launch
-- An optional update check with a verified download
+- Built-in color themes and custom themes
+- English and Japanese, plus languages you make
+- Application font size and font weights
+- Resident mode for quick launch, and an option to open folders with this app
 
 ## Requirements
 
 - Windows 10 or later
 - No additional runtime or GPU required
-- A shell is needed only for the shell panel (PowerShell)
 
 ## Installation
 
-An installer and a zip package are provided with the same contents. The installer needs no administrator rights, and the zip can be extracted to any folder you can write to.
+An installer and a zip package are provided with the same contents. The installer needs no administrator rights.
 
 ## License
 
